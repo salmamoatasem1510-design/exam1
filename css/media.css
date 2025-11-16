@@ -1,22 +1,268 @@
+@media screen  and (max-width: 600px){
+    
+     .home-title h1{
+        width: 70%;
+        text-align: center;
+        margin-left: 50px;
+    }
+    .home-title p{
+        width: 80%;
+       
+    }
+.home-section form{
+    width: 90%;
+}
+
+.second-section .card-body{
+    margin: auto;
+}
+.nav li {
+margin: auto;
+}
+
+.tab-pane .row{
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+.tab-pane .right-cards{
+    width: 90%;
+    padding: 0;
+}
+
+.tab-pane .left-cards{
+    width: 100%;
+}
+.button3{
+    margin-left: 60px;
+    margin-block: 20px;
+}
+.avatar-logo{
+    margin: auto;
+   
+    margin-bottom: 10px;
+}
+.text-section4 p{
+    
+    width: fit-content;
+    text-align: center;
+    margin: 0;
+}
+.text-section4 h5{
+
+width: 100%;
+text-align: center;
+
+margin-right: 60px;
+}
+.section4-pro{
+   
+    width: fit-content;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    justify-items: center;
+    
+}
+.section-five .container{
+    overflow: hidden;
+    width: 100%;
+}
+
+
+.section-five .header  {
+width: 100%;
+} 
+.section-six .header  {
+width: 100%;
+} 
+
+}
+
+.section-five .header p{
+    width: fit-content;
+    text-align: center;
+}
+.section-six .header p{
+    width: fit-content;
+    text-align: center;
+}
+
+
+
+.section-six .container{
+width: 100%;
+    }
+
+.section-six .cardd2{
+    width:300px;
+    margin-block: 20px;
+}
+.social span{
+   margin-inline: 1px;
+}
+
+.section-six form .row {
+    display: flex;
+    flex-direction: column;
+}
+.section-six form .row .col-6{
+    width: 100%;
+}
+
+
+.up{
+    display: flex;
+    flex-direction: column;
+    gap: 10px 20px;
+    
+}
+.social{
+margin-block: 15px;
+}
+
 /* sm */
-@media screen and (min-width: 567px) {
+
+@media screen and (min-width:600px) and (max-width: 1000px) {
     
+    .home-title h1{
+        width: 70%;
+        text-align: center;
+        margin-left: 50px;
+    }
+    .home-title p{
+        width: 80%;
+       
+    }
+.home-section form{
+    width: 90%;
+}
+
+.second-section .row{
+   display: flex;
+   flex-direction: column;
+}
+.second-section .carda{
+    width: 100%;
+    margin: auto;
+    gap: 0 20px;
+}
+.nav li {
+margin: auto;
+}
+
+.tab-pane .row{
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+.tab-pane .right-cards{
+    width: 90%;
+    padding: 0;
+}
+
+.tab-pane .left-cards{
+    width: 100%;
+}
+.button3{
+    margin-left: 60px;
+    margin-block: 20px;
+}
+.avatar-logo{
+    margin: auto;
+   
+    margin-bottom: 10px;
+}
+.text-section4 p{
     
+    width: fit-content;
+    text-align: center;
+    margin: 0;
+}
+.text-section4 h5{
+
+width: 100%;
+text-align: center;
+
+margin-right: 60px;
+}
+.section4-pro{
+   
+    width: fit-content;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    justify-items: center;
+    
+}
+.section-five .container{
+    overflow: hidden;
+    width: 100%;
+}
+
+
+.section-five .header  {
+width: 100%;
+} 
+.section-six .header  {
+width: 100%;
+} 
+
+
+
+.section-five .header p{
+    width: fit-content;
+    text-align: center;
+}
+.section-six .header p{
+    width: fit-content;
+    text-align: center;
+}
+
+
+
+.section-six .container{
+width: 100%;
+    }
+
+.section-six .cardd2{
+    width:300px;
+    margin-block: 20px;
+}
+.social span{
+   margin-inline: 1px;
+}
+
+.section-six form .row {
+    display: flex;
+    flex-direction: column;
+}
+.section-six form .row .col-6{
+    width: 100%;
+}
+
+
+.up{
+    display: flex;
+    flex-direction: column;
+    gap: 10px 20px;
+    
+}
+.social{
+margin-block: 15px;
+}
 }
 /* md */
-@media screen and (min-width: 768px) {
-
-    
-}
-/* lg */
-@media screen and (min-width: 992px) {
-    
-}
-/* xl */
-@media screen and (min-width: 1200px) {
-    
-}
-/* xxl */
-@media screen and (min-width: 1400px) {
-    
-}
+/* 

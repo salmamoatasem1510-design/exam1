@@ -4,8 +4,22 @@
 div img{
     width: 100%;
 }
+.moov-colour{
+    background-color:#F3E8FF;
+    color: #7C3AED;
+}
+.greeen{
+    color: #37BC68;
+}
 
-
+.orange-colour{
+    background-color:#FEF9C2 ;
+    color: #D08700;
+}
+.blue-colour{
+    background-color:#E0E7FF ;
+    color:#4F39F6 ;
+}
 :root{
     --main-color:#7C3AED;
 }
