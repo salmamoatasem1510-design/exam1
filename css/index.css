@@ -1,0 +1,382 @@
+
+
+
+div img{
+    width: 100%;
+}
+
+
+:root{
+    --main-color:#7C3AED;
+}
+
+.violet-color{
+    color: var(--main-color);
+}
+.home-title{
+    padding-top: 100px;
+}
+.bg-violet{
+    background-color: #7C3AED;
+}
+
+.home-section{
+background-image : linear-gradient(#402460b1,#412263cb),url(../images/hero-bg-img.png) ;
+background-size: cover;
+background-position: center;
+ 
+}
+
+.form-select{
+    --bs-form-select-bg-img:none;
+}
+.w-60{
+    width: 60%;
+}
+.btn-primary {
+    --bs-btn-bg:var(--main-color);
+    --bs-btn-border-color:var(--main-color);
+    
+}
+.btn-primary:hover{
+      --bs-btn-bg:#7142a7b1;
+}
+.fit-content{
+    width: fit-content;
+}
+.border-header{
+    color:var(--main-color);
+    background-color:#F6F3FF ;
+    border-color: #c8c4e4;
+     position: relative;
+}
+.border-header::before{
+content: "";
+width: 40%;
+height: 3px;
+background-image: linear-gradient(to left, rgb(178, 78, 178) 70%, white);
+position: absolute;
+top: 50%; 
+  right: 100%; 
+ margin-right: 10px;
+}
+.border-header::after{
+content: "";
+width: 40%;
+height: 3px;
+background-image: linear-gradient(to right, rgb(178, 78, 178) 70%, white);
+position: absolute;
+top: 50%; 
+  left: 100%; 
+ margin-left: 10px;
+}
+
+.linear{
+    background-image: linear-gradient(to right, #8122FE 35% ,#EB914D 70%);
+    background-clip: text;
+    color: transparent;
+}
+.linear-bg{
+    background-image: linear-gradient(45deg, #E65CD3  ,#EB914D 70%);
+    background-clip:image;
+    background-color: transparent;
+}
+.card-title{
+     color:var(--main-color);
+}
+.moov{
+    background-color:#EDE9FE ;
+    color: var(--main-color);
+    border: none;
+}
+
+.moov:hover{
+    background-color:#ccbde0 ;
+     color: var(--main-color);
+   
+}
+.width{
+    width: 130px;
+}
+.widthh{
+width: fit-content;
+}
+
+.zoom{
+    transition: transform .2s;
+}
+.zoom:hover{
+    transform: scale(1.1);
+    -webkit-transform: scale(1.1);
+    -moz-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    -o-transform: scale(1.1);
+}
+.w-40{
+    width: 40%;
+}
+.margin-bottom{
+    margin-bottom: 20px;
+}
+.card-2{
+    transition: transform 0.3s;
+    -webkit-transition: transform 0.3s;
+    -moz-transition: transform 0.3s;
+    -ms-transition: transform 0.3s;
+    -o-transition: transform 0.3s;
+}
+
+
+.card-2:hover{
+    border:  2px solid violet ;
+    transform:scaleY(1.01);
+    -webkit-transform:scaleY(1.01);
+    -moz-transform:scaleY(1.01);
+    -ms-transform:scaleY(1.01);
+    -o-transform:scaleY(1.01);
+}
+.pink{
+    color: #E65CD3;
+}
+.height{
+    height: fit-content;
+}
+.bg-secondaryy{
+    background-color: rgb(249, 248, 248);
+}
+.check-box{
+    background-color: #F5F3FF;
+}
+.accent-violet-600 {
+    accent-color: oklch(51.502% 0.16809 300.745);
+}
+.social-hov{
+    background-color:#AE60FD;
+    transition: transform 0.3s;
+    -webkit-transition: transform 0.3s;
+    -moz-transition: transform 0.3s;
+    -ms-transition: transform 0.3s;
+    -o-transition: transform 0.3s;
+}
+
+.social-hov:hover{
+    background-color:#A478DC;
+    transform: scale(1.1);
+    -webkit-transform: scale(1.1);
+    -moz-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    -o-transform: scale(1.1);
+}
+.social-hov2{
+    background-color: #6716aa;
+}
+.social-hov2:hover{
+    background-color:oklch(0.54 0.28 292.86);
+    transform: scale(1.1);
+    -webkit-transform: scale(1.1);
+    -moz-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    -o-transform: scale(1.1);
+}
+
+.footer-color{
+  background-color: #501795;  
+}
+.fs-15{
+    font-size: 15px;
+}
+.new{
+    width:200px;
+    height: 80px;
+    background-image: linear-gradient(#402460b1,#412263cb),url(../images/featured-properties-img-2.png) ;
+    background-size: cover;
+    background-position: center;
+    border-radius:10px ;
+    -webkit-border-radius:10px ;
+    -moz-border-radius:10px ;
+    -ms-border-radius:10px ;
+    -o-border-radius:10px ;
+    transition: hover 0.3s;
+    -webkit-transition: hover 0.3s;
+    -moz-transition: hover 0.3s;
+    -ms-transition: hover 0.3s;
+    -o-transition: hover 0.3s;
+}
+.new:hover{
+    background-image: linear-gradient(#231532b1,#4b1f7bcb),url(../images/featured-properties-img-2.png);
+}
+.new2:hover{
+    background-image: linear-gradient(#231532b1,#4b1f7bcb),url(../images/featured-properties-img-3\ \(2\).png) ;
+}
+.new3:hover{
+    background-image: linear-gradient(#231532b1,#4b1f7bcb),url(../images/hero-bg-img.png) ;
+}
+
+.new2{
+    width:200px;
+    height: 80px;
+    background-image: linear-gradient(#402460b1,#412263cb),url(../images/featured-properties-img-3\ \(2\).png) ;
+    background-size: cover;
+    background-position: center;
+    border-radius:10px ;
+    -webkit-border-radius:10px ;
+    -moz-border-radius:10px ;
+    -ms-border-radius:10px ;
+    -o-border-radius:10px ;
+     transition: hover 0.3s;
+    -webkit-transition: hover 0.3s;
+    -moz-transition: hover 0.3s;
+    -ms-transition: hover 0.3s;
+    -o-transition: hover 0.3s;
+}
+
+.new3{
+    width:200px;
+    height: 80px;
+    background-image: linear-gradient(#402460b1,#412263cb),url(../images/hero-bg-img.png) ;
+    background-size: cover;
+    background-position: center;
+    border-radius:10px ;
+    -webkit-border-radius:10px ;
+    -moz-border-radius:10px ;
+    -ms-border-radius:10px ;
+    -o-border-radius:10px ;
+     transition: hover 0.3s;
+    -webkit-transition: hover 0.3s;
+    -moz-transition: hover 0.3s;
+    -ms-transition: hover 0.3s;
+    -o-transition: hover 0.3s;
+}
+.carousel-indicators [data-bs-target] {
+    box-sizing: content-box;
+    flex: 0 1 auto;
+    width: 13px;
+    height: 13px;
+    padding: 0;
+    margin-right: 3px;
+    margin-left: 3px;
+    text-indent: -999px;
+    cursor: pointer;
+    background-clip: padding-box;
+    border-radius: 50%;
+}
+.carousel-indicators [data-bs-target]:hover{
+   opacity: 1;
+}
+ .avatar-logo{
+    width: 60px;
+ }
+ .carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708'/%3e%3c/svg%3e");
+    
+}
+.bg-section2{
+    background-color: #4E1799;
+}
+.w-10{
+    width:60px;
+}
+.carda{
+    overflow: hidden;
+}
+.w-85{
+    width: 90%;
+}
+.resourse p span{
+    margin: 0;
+    transition: margin-left 0.5s;
+    -webkit-transition: margin-left 0.5s;
+    -moz-transition: margin-left 0.5s;
+    -ms-transition: margin-left 0.5s;
+    -o-transition: margin-left 0.5s;
+}
+.resourse h4{
+    transition: color 0.3s;
+    -webkit-transition: color 0.3s;
+    -moz-transition: color 0.3s;
+    -ms-transition: color 0.3s;
+    -o-transition: color 0.3s;
+}
+
+.resourse:hover h4{
+color: #8122FE;
+}
+.resourse:hover p span{
+margin-left: 10px;
+}
+.bg-green{
+background-color: #DBFCE7;
+color: #37BC68;
+}
+
+
+.resourse2 p span{
+    margin: 0;
+    transition: margin-left 0.5s;
+    -webkit-transition: margin-left 0.5s;
+    -moz-transition: margin-left 0.5s;
+    -ms-transition: margin-left 0.5s;
+    -o-transition: margin-left 0.5s;
+}
+.resourse2 h4{
+    transition: color 0.3s;
+    -webkit-transition: color 0.3s;
+    -moz-transition: color 0.3s;
+    -ms-transition: color 0.3s;
+    -o-transition: color 0.3s;
+}
+
+.resourse2:hover h4{
+color: #37BC68;
+}
+.resourse2:hover p span{
+margin-left: 10px;
+}
+.c-green{
+    color:  #37BC68;
+}
+.prop1{
+    transition: color 0.3s;
+    -webkit-transition: color 0.3s;
+    -moz-transition: color 0.3s;
+    -ms-transition: color 0.3s;
+    -o-transition: color 0.3s;
+}
+
+.prop1:hover p {
+color: #7C3AED;
+}
+
+.bg-yellow{
+    color:#D08700 ;
+    background-color:#FEF9C2 ;
+}
+.button-hov:hover{
+background-color: #501795;
+}
+
+.mezaa{
+    background-color: #7C3AED;
+    color: whitesmoke;
+}
+.camera{
+    background-color: #293c4a;
+}
+.heart{
+    background: rgb(233, 227, 227);
+    color: grey;
+    transition: color 0.3s;
+    -webkit-transition: color 0.3s;
+    -moz-transition: color 0.3s;
+    -ms-transition: color 0.3s;
+    -o-transition: color 0.3s;
+}
+.heart:hover{
+    color: red;
+}
+.meeza2{
+    background-color: #37BC68;
+}
+.meeza3{
+    background-color: orangered;
+}
